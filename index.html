@@ -3,44 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Phase A (2025–2035) | Scaling, Integration & Structural Reallocation</title>
-    <meta name="description" content="Phase A (2025-2035): The decisive decade for emerging economies to convert foundational reforms into scalable growth through market integration, structural reallocation, and productivity-driven poverty reduction.">
+    <title>Economic Diffusion | Development Economics</title>
+    <meta name="description" content="Explore the concept of Economic Diffusion in development economics - the spread of innovation, technology, and economic practices across economies.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
-            --bg-primary: #0a0e1a;
-            --bg-secondary: #111827;
-            --bg-card: #1a2235;
-            --bg-card-hover: #1f2a40;
-            --text-primary: #f0f4fc;
+            --bg-primary: #0c1222;
+            --bg-secondary: #111a2e;
+            --bg-card: #162036;
+            --bg-card-hover: #1c2844;
+            --text-primary: #f1f5f9;
             --text-secondary: #94a3b8;
             --text-muted: #64748b;
-            --accent-gold: #d4a843;
-            --accent-gold-light: #f0d078;
-            --accent-blue: #3b82f6;
-            --accent-blue-light: #60a5fa;
-            --accent-teal: #14b8a6;
-            --accent-emerald: #10b981;
-            --accent-purple: #8b5cf6;
-            --accent-rose: #f43f5e;
-            --accent-orange: #f97316;
-            --border-subtle: rgba(148, 163, 184, 0.1);
-            --border-medium: rgba(148, 163, 184, 0.2);
-            --gradient-gold: linear-gradient(135deg, #d4a843, #f0d078);
-            --gradient-blue: linear-gradient(135deg, #3b82f6, #60a5fa);
-            --gradient-hero: linear-gradient(180deg, #0a0e1a 0%, #111827 50%, #0f172a 100%);
-            --shadow-card: 0 4px 24px rgba(0,0,0,0.3);
-            --shadow-glow: 0 0 40px rgba(212, 168, 67, 0.1);
+            --accent-primary: #06d6a0;
+            --accent-secondary: #118ab2;
+            --accent-tertiary: #ef476f;
+            --accent-gold: #ffd166;
+            --gradient-hero: linear-gradient(135deg, #0c1222 0%, #111a2e 50%, #0d1521 100%);
+            --gradient-accent: linear-gradient(135deg, #06d6a0, #118ab2);
+            --border-subtle: rgba(148, 163, 184, 0.08);
+            --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.3);
         }
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
-        html {
-            scroll-behavior: smooth;
-            font-size: 16px;
-        }
+        html { scroll-behavior: smooth; }
 
         body {
             font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -50,83 +39,83 @@
             overflow-x: hidden;
         }
 
-        /* ── Navigation ── */
+        /* Navigation */
         .nav {
             position: fixed;
             top: 0;
             left: 0;
             right: 0;
             z-index: 1000;
-            padding: 0 2rem;
-            transition: all 0.4s ease;
+            padding: 1rem 2rem;
+            transition: all 0.3s ease;
             background: transparent;
         }
 
         .nav.scrolled {
-            background: rgba(10, 14, 26, 0.92);
+            background: rgba(12, 18, 34, 0.95);
             backdrop-filter: blur(20px);
             border-bottom: 1px solid var(--border-subtle);
         }
 
         .nav-inner {
-            max-width: 1400px;
+            max-width: 1200px;
             margin: 0 auto;
             display: flex;
             align-items: center;
             justify-content: space-between;
-            height: 72px;
         }
 
         .nav-brand {
             font-family: 'Playfair Display', serif;
-            font-size: 1.25rem;
-            font-weight: 800;
-            color: var(--accent-gold);
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--text-primary);
             text-decoration: none;
-            letter-spacing: -0.02em;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
         }
 
-        .nav-brand span {
-            color: var(--text-secondary);
-            font-family: 'Inter', sans-serif;
-            font-weight: 400;
-            font-size: 0.85rem;
-            margin-left: 0.75rem;
+        .nav-brand-icon {
+            width: 32px;
+            height: 32px;
+            background: var(--gradient-accent);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .nav-brand-icon svg {
+            width: 18px;
+            height: 18px;
+            stroke: var(--bg-primary);
+            fill: none;
+            stroke-width: 2;
         }
 
         .nav-links {
             display: flex;
-            gap: 0.25rem;
+            gap: 0.5rem;
             list-style: none;
         }
 
         .nav-links a {
             color: var(--text-secondary);
             text-decoration: none;
-            font-size: 0.8rem;
+            font-size: 0.85rem;
             font-weight: 500;
-            padding: 0.5rem 0.85rem;
-            border-radius: 6px;
+            padding: 0.5rem 1rem;
+            border-radius: 8px;
             transition: all 0.2s;
-            letter-spacing: 0.01em;
         }
 
         .nav-links a:hover {
             color: var(--text-primary);
-            background: rgba(255,255,255,0.05);
+            background: rgba(255, 255, 255, 0.05);
         }
 
-        .nav-mobile-toggle {
-            display: none;
-            background: none;
-            border: none;
-            color: var(--text-primary);
-            font-size: 1.5rem;
-            cursor: pointer;
-            padding: 0.5rem;
-        }
-
-        /* ── Hero ── */
+        /* Hero Section */
         .hero {
             position: relative;
             min-height: 100vh;
@@ -135,83 +124,24 @@
             justify-content: center;
             background: var(--gradient-hero);
             overflow: hidden;
-            padding: 6rem 2rem 4rem;
+            padding: 8rem 2rem 6rem;
         }
 
-        .hero-bg-grid {
+        .hero-bg {
             position: absolute;
             inset: 0;
-            background-image:
-                linear-gradient(rgba(59, 130, 246, 0.03) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(59, 130, 246, 0.03) 1px, transparent 1px);
-            background-size: 60px 60px;
-            mask-image: radial-gradient(ellipse at center, black 30%, transparent 75%);
+            background-image: 
+                radial-gradient(circle at 20% 50%, rgba(6, 214, 160, 0.08) 0%, transparent 50%),
+                radial-gradient(circle at 80% 50%, rgba(17, 138, 178, 0.08) 0%, transparent 50%);
         }
 
-        .hero-glow {
+        .hero-grid {
             position: absolute;
-            top: 20%;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 800px;
-            height: 600px;
-            background: radial-gradient(ellipse, rgba(212, 168, 67, 0.06) 0%, transparent 70%);
-            pointer-events: none;
-        }
-
-        .hero-map-svg {
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            width: 110%;
-            max-width: 1400px;
-            opacity: 0.12;
-            pointer-events: none;
-        }
-
-        .hero-map-svg .connection-line {
-            stroke-dasharray: 8 4;
-            animation: dash-flow 20s linear infinite;
-        }
-
-        @keyframes dash-flow {
-            to { stroke-dashoffset: -240; }
-        }
-
-        .hero-map-svg .pulse-city {
-            animation: city-pulse 3s ease-in-out infinite;
-        }
-
-        .hero-map-svg .pulse-city:nth-child(2) { animation-delay: 0.5s; }
-        .hero-map-svg .pulse-city:nth-child(3) { animation-delay: 1s; }
-        .hero-map-svg .pulse-city:nth-child(4) { animation-delay: 1.5s; }
-        .hero-map-svg .pulse-city:nth-child(5) { animation-delay: 2s; }
-
-        @keyframes city-pulse {
-            0%, 100% { r: 4; opacity: 0.8; }
-            50% { r: 7; opacity: 1; }
-        }
-
-        /* SVG icon styles */
-        .svg-icon {
-            width: 24px;
-            height: 24px;
-            stroke: currentColor;
-            fill: none;
-            stroke-width: 1.5;
-            stroke-linecap: round;
-            stroke-linejoin: round;
-        }
-
-        .svg-icon-lg {
-            width: 28px;
-            height: 28px;
-        }
-
-        .svg-icon-xl {
-            width: 32px;
-            height: 32px;
+            inset: 0;
+            background-image: 
+                linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+            background-size: 50px 50px;
         }
 
         .hero-content {
@@ -227,47 +157,34 @@
             gap: 0.5rem;
             padding: 0.5rem 1.25rem;
             border-radius: 50px;
-            border: 1px solid rgba(212, 168, 67, 0.3);
-            background: rgba(212, 168, 67, 0.08);
-            color: var(--accent-gold);
-            font-size: 0.8rem;
+            border: 1px solid rgba(6, 214, 160, 0.3);
+            background: rgba(6, 214, 160, 0.08);
+            color: var(--accent-primary);
+            font-size: 0.75rem;
             font-weight: 600;
-            letter-spacing: 0.08em;
+            letter-spacing: 0.1em;
             text-transform: uppercase;
             margin-bottom: 2rem;
         }
 
-        .hero-badge-dot {
-            width: 6px;
-            height: 6px;
-            border-radius: 50%;
-            background: var(--accent-gold);
-            animation: pulse-dot 2s ease-in-out infinite;
-        }
-
-        @keyframes pulse-dot {
-            0%, 100% { opacity: 1; transform: scale(1); }
-            50% { opacity: 0.5; transform: scale(1.5); }
-        }
-
         .hero h1 {
             font-family: 'Playfair Display', serif;
-            font-size: clamp(2.5rem, 6vw, 4.5rem);
-            font-weight: 900;
-            line-height: 1.1;
-            letter-spacing: -0.03em;
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            font-weight: 700;
+            line-height: 1.15;
             margin-bottom: 1.5rem;
+            letter-spacing: -0.02em;
         }
 
-        .hero h1 .gold {
-            background: var(--gradient-gold);
+        .hero h1 span {
+            background: var(--gradient-accent);
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
         }
 
         .hero-subtitle {
-            font-size: clamp(1rem, 2vw, 1.25rem);
+            font-size: clamp(1.1rem, 2vw, 1.35rem);
             color: var(--text-secondary);
             max-width: 700px;
             margin: 0 auto 3rem;
@@ -278,24 +195,26 @@
         .hero-stats {
             display: grid;
             grid-template-columns: repeat(4, 1fr);
-            gap: 1px;
-            background: var(--border-subtle);
-            border-radius: 16px;
-            overflow: hidden;
-            max-width: 750px;
+            gap: 1rem;
+            max-width: 700px;
             margin: 0 auto;
         }
 
         .hero-stat {
-            background: rgba(26, 34, 53, 0.8);
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: 12px;
             padding: 1.5rem 1rem;
             text-align: center;
         }
 
         .hero-stat-value {
-            font-size: 1.75rem;
-            font-weight: 800;
-            color: var(--accent-gold);
+            font-size: 2rem;
+            font-weight: 700;
+            background: var(--gradient-accent);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
             line-height: 1.2;
         }
 
@@ -304,11 +223,11 @@
             color: var(--text-muted);
             text-transform: uppercase;
             letter-spacing: 0.08em;
-            margin-top: 0.25rem;
+            margin-top: 0.5rem;
             font-weight: 500;
         }
 
-        .hero-scroll-indicator {
+        .hero-scroll {
             position: absolute;
             bottom: 2rem;
             left: 50%;
@@ -324,7 +243,7 @@
             animation: float 3s ease-in-out infinite;
         }
 
-        .hero-scroll-indicator .arrow {
+        .hero-scroll-arrow {
             width: 1px;
             height: 30px;
             background: linear-gradient(to bottom, var(--text-muted), transparent);
@@ -335,10 +254,9 @@
             50% { transform: translateX(-50%) translateY(8px); }
         }
 
-        /* ── Section shared ── */
+        /* Sections */
         section {
             padding: 6rem 2rem;
-            position: relative;
         }
 
         .container {
@@ -357,10 +275,10 @@
             font-weight: 700;
             letter-spacing: 0.15em;
             text-transform: uppercase;
-            color: var(--accent-gold);
+            color: var(--accent-primary);
             margin-bottom: 1rem;
             position: relative;
-            padding-left: 2rem;
+            padding-left: 1.5rem;
         }
 
         .section-label::before {
@@ -368,18 +286,17 @@
             position: absolute;
             left: 0;
             top: 50%;
-            width: 1.25rem;
+            width: 1rem;
             height: 1px;
-            background: var(--accent-gold);
+            background: var(--accent-primary);
         }
 
         .section-title {
             font-family: 'Playfair Display', serif;
-            font-size: clamp(2rem, 4vw, 3rem);
-            font-weight: 800;
-            line-height: 1.15;
-            letter-spacing: -0.02em;
-            margin-bottom: 1.25rem;
+            font-size: clamp(2rem, 4vw, 2.75rem);
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1.5rem;
         }
 
         .section-subtitle {
@@ -390,19 +307,12 @@
             font-weight: 300;
         }
 
-        .divider {
-            width: 100%;
-            height: 1px;
-            background: var(--border-subtle);
-            margin: 0;
-        }
-
-        /* ── Executive Summary ── */
-        .executive {
+        /* Definition Section */
+        .definition {
             background: var(--bg-secondary);
         }
 
-        .executive-grid {
+        .definition-grid {
             display: grid;
             grid-template-columns: 1fr 1fr;
             gap: 4rem;
@@ -410,7 +320,7 @@
             margin-top: 3rem;
         }
 
-        .executive-text p {
+        .definition-text p {
             color: var(--text-secondary);
             font-size: 1.05rem;
             line-height: 1.85;
@@ -418,80 +328,183 @@
             font-weight: 300;
         }
 
-        .executive-text p:first-child::first-line {
-            color: var(--text-primary);
-            font-weight: 500;
+        .definition-text p:first-child::first-letter {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            float: left;
+            line-height: 1;
+            margin-right: 0.75rem;
+            margin-top: 0.25rem;
+            background: var(--gradient-accent);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
         }
 
-        .executive-image {
-            border-radius: 16px;
-            overflow: hidden;
-            border: 1px solid var(--border-subtle);
-            box-shadow: var(--shadow-card);
-        }
-
-        .executive-image img {
-            width: 100%;
-            height: auto;
-            display: block;
-        }
-
-        /* ── Theory of Change ── */
-        .theory-cards {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 1.5rem;
-            margin-top: 3rem;
-        }
-
-        .theory-card {
+        .definition-card {
             background: var(--bg-card);
             border: 1px solid var(--border-subtle);
             border-radius: 16px;
-            padding: 2rem;
-            transition: all 0.3s ease;
+            padding: 2.5rem;
             position: relative;
             overflow: hidden;
         }
 
-        .theory-card::before {
+        .definition-card::before {
             content: '';
             position: absolute;
             top: 0;
             left: 0;
             right: 0;
             height: 3px;
-            background: var(--gradient-gold);
-            opacity: 0;
-            transition: opacity 0.3s;
+            background: var(--gradient-accent);
         }
 
-        .theory-card:hover {
+        .definition-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 1.5rem;
+            color: var(--text-primary);
+        }
+
+        .definition-list {
+            list-style: none;
+        }
+
+        .definition-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            padding: 1rem 0;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .definition-list li:last-child {
+            border-bottom: none;
+        }
+
+        .definition-list-icon {
+            width: 24px;
+            height: 24px;
+            min-width: 24px;
+            background: rgba(6, 214, 160, 0.15);
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-top: 0.1rem;
+        }
+
+        .definition-list-icon svg {
+            width: 14px;
+            height: 14px;
+            stroke: var(--accent-primary);
+            fill: none;
+            stroke-width: 2;
+        }
+
+        .definition-list span {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        /* Concepts Section */
+        .concepts {
+            background: var(--bg-primary);
+        }
+
+        .concepts-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        .concept-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: 16px;
+            padding: 2rem;
+            transition: all 0.3s ease;
+        }
+
+        .concept-card:hover {
             background: var(--bg-card-hover);
-            border-color: rgba(212, 168, 67, 0.2);
-            transform: translateY(-2px);
+            border-color: rgba(6, 214, 160, 0.2);
+            transform: translateY(-4px);
         }
 
-        .theory-card:hover::before {
-            opacity: 1;
-        }
-
-        .theory-card-icon {
+        .concept-icon {
             width: 48px;
             height: 48px;
             border-radius: 12px;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 1.3rem;
             margin-bottom: 1.25rem;
+            font-size: 1.5rem;
         }
 
-        .theory-card h3 {
-            font-size: 1.1rem;
-            font-weight: 700;
+        .concept-icon.green { background: rgba(6, 214, 160, 0.15); }
+        .concept-icon.blue { background: rgba(17, 138, 178, 0.15); }
+        .concept-icon.pink { background: rgba(239, 71, 111, 0.15); }
+
+        .concept-card h3 {
+            font-size: 1.15rem;
             margin-bottom: 0.75rem;
-            letter-spacing: -0.01em;
+            color: var(--text-primary);
+        }
+
+        .concept-card p {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+
+        /* Theory Section */
+        .theory {
+            background: var(--bg-secondary);
+        }
+
+        .theory-content {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 4rem;
+            margin-top: 3rem;
+        }
+
+        .theory-main h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1.25rem;
+            color: var(--text-primary);
+        }
+
+        .theory-main p {
+            color: var(--text-secondary);
+            font-size: 1rem;
+            line-height: 1.85;
+            margin-bottom: 1.5rem;
+        }
+
+        .theory-sidebar {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .theory-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: 12px;
+            padding: 1.5rem;
+        }
+
+        .theory-card h4 {
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--accent-primary);
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            margin-bottom: 0.75rem;
         }
 
         .theory-card p {
@@ -500,16 +513,9 @@
             line-height: 1.7;
         }
 
-        .icon-energy { background: rgba(249, 115, 22, 0.12); color: var(--accent-orange); }
-        .icon-trade { background: rgba(59, 130, 246, 0.12); color: var(--accent-blue); }
-        .icon-land { background: rgba(16, 185, 129, 0.12); color: var(--accent-emerald); }
-        .icon-digital { background: rgba(139, 92, 246, 0.12); color: var(--accent-purple); }
-        .icon-credit { background: rgba(212, 168, 67, 0.12); color: var(--accent-gold); }
-        .icon-firm { background: rgba(20, 184, 166, 0.12); color: var(--accent-teal); }
-
-        /* ── Timeline ── */
+        /* Timeline Section */
         .timeline-section {
-            background: var(--bg-secondary);
+            background: var(--bg-primary);
         }
 
         .timeline {
@@ -525,7 +531,7 @@
             top: 0;
             bottom: 0;
             width: 2px;
-            background: linear-gradient(to bottom, var(--accent-gold), var(--accent-blue), var(--accent-teal));
+            background: linear-gradient(to bottom, var(--accent-primary), var(--accent-secondary));
         }
 
         .timeline-item {
@@ -543,575 +549,373 @@
             top: 0.25rem;
             width: 14px;
             height: 14px;
+            background: var(--accent-primary);
             border-radius: 50%;
-            border: 3px solid var(--accent-gold);
-            background: var(--bg-secondary);
-            transform: translateX(-50%);
-            left: -2.95rem;
+            transform: translateX(-6px);
         }
 
-        .timeline-item:nth-child(2) .timeline-dot { border-color: var(--accent-blue); }
-        .timeline-item:nth-child(3) .timeline-dot { border-color: var(--accent-teal); }
-
-        .timeline-year {
-            font-size: 0.75rem;
-            font-weight: 700;
-            color: var(--accent-gold);
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
+        .timeline-item h3 {
+            font-size: 1.15rem;
             margin-bottom: 0.5rem;
+            color: var(--text-primary);
         }
 
-        .timeline-item:nth-child(2) .timeline-year { color: var(--accent-blue); }
-        .timeline-item:nth-child(3) .timeline-year { color: var(--accent-teal); }
-
-        .timeline-title {
-            font-size: 1.35rem;
-            font-weight: 700;
-            margin-bottom: 0.75rem;
-            letter-spacing: -0.01em;
-        }
-
-        .timeline-text {
-            color: var(--text-secondary);
-            font-size: 0.95rem;
-            line-height: 1.8;
-            max-width: 600px;
-        }
-
-        /* ── Pillar cards (main sections) ── */
-        .pillars {
-            margin-top: 3rem;
-        }
-
-        .pillar {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 4rem;
-            align-items: start;
-            padding: 4rem 0;
-            border-bottom: 1px solid var(--border-subtle);
-        }
-
-        .pillar:last-child {
-            border-bottom: none;
-        }
-
-        .pillar:nth-child(even) {
-            direction: rtl;
-        }
-
-        .pillar:nth-child(even) > * {
-            direction: ltr;
-        }
-
-        .pillar-number {
-            font-family: 'Playfair Display', serif;
-            font-size: 4rem;
-            font-weight: 900;
-            color: rgba(212, 168, 67, 0.1);
-            line-height: 1;
-            margin-bottom: 1rem;
-        }
-
-        .pillar-title {
-            font-size: 1.5rem;
-            font-weight: 800;
-            margin-bottom: 1rem;
-            letter-spacing: -0.02em;
-            line-height: 1.3;
-        }
-
-        .pillar-text {
-            color: var(--text-secondary);
-            font-size: 0.95rem;
-            line-height: 1.85;
-            margin-bottom: 1.5rem;
-        }
-
-        .pillar-highlights {
-            list-style: none;
-            display: flex;
-            flex-direction: column;
-            gap: 0.6rem;
-        }
-
-        .pillar-highlights li {
-            font-size: 0.85rem;
-            color: var(--text-secondary);
-            padding-left: 1.5rem;
-            position: relative;
-            line-height: 1.6;
-        }
-
-        .pillar-highlights li::before {
-            content: '';
-            position: absolute;
-            left: 0;
-            top: 0.55rem;
-            width: 6px;
-            height: 6px;
-            border-radius: 50%;
-            background: var(--accent-gold);
-        }
-
-        .pillar-visual {
-            background: var(--bg-card);
-            border: 1px solid var(--border-subtle);
-            border-radius: 16px;
-            padding: 2.5rem;
-            position: relative;
-        }
-
-        .pillar-visual-stat {
-            text-align: center;
-            padding: 1.5rem 0;
-        }
-
-        .pillar-visual-stat .big-number {
-            font-size: 3.5rem;
-            font-weight: 900;
-            line-height: 1;
-            margin-bottom: 0.5rem;
-        }
-
-        .pillar-visual-stat .stat-desc {
-            font-size: 0.85rem;
-            color: var(--text-muted);
-            max-width: 250px;
-            margin: 0 auto;
-            line-height: 1.5;
-        }
-
-        .pillar-visual-bars {
-            display: flex;
-            flex-direction: column;
-            gap: 1.25rem;
-        }
-
-        .bar-item-label {
+        .timeline-item .period {
             font-size: 0.8rem;
+            color: var(--accent-primary);
             font-weight: 600;
-            margin-bottom: 0.4rem;
+            letter-spacing: 0.05em;
+            margin-bottom: 0.75rem;
+        }
+
+        .timeline-item p {
             color: var(--text-secondary);
+            font-size: 0.95rem;
+            line-height: 1.75;
+            max-width: 700px;
         }
 
-        .bar-track {
-            height: 8px;
-            background: rgba(255,255,255,0.05);
-            border-radius: 4px;
-            overflow: hidden;
-        }
-
-        .bar-fill {
-            height: 100%;
-            border-radius: 4px;
-            transition: width 1.5s ease-out;
-            width: 0;
-        }
-
-        .bar-fill.gold { background: var(--gradient-gold); }
-        .bar-fill.blue { background: var(--gradient-blue); }
-        .bar-fill.teal { background: linear-gradient(135deg, var(--accent-teal), #2dd4bf); }
-        .bar-fill.emerald { background: linear-gradient(135deg, var(--accent-emerald), #34d399); }
-        .bar-fill.purple { background: linear-gradient(135deg, var(--accent-purple), #a78bfa); }
-        .bar-fill.orange { background: linear-gradient(135deg, var(--accent-orange), #fb923c); }
-
-        /* ── Diffusion / Poverty section ── */
-        .diffusion {
+        /* Examples Section */
+        .examples {
             background: var(--bg-secondary);
         }
 
-        .diffusion-flow {
-            display: grid;
-            grid-template-columns: repeat(5, 1fr);
-            gap: 0;
-            margin-top: 3rem;
-            position: relative;
-        }
-
-        .diffusion-flow::before {
-            content: '';
-            position: absolute;
-            top: 50%;
-            left: 5%;
-            right: 5%;
-            height: 2px;
-            background: linear-gradient(to right, var(--accent-gold), var(--accent-blue), var(--accent-teal), var(--accent-emerald), var(--accent-purple));
-            z-index: 0;
-        }
-
-        .flow-step {
-            text-align: center;
-            position: relative;
-            z-index: 1;
-        }
-
-        .flow-node {
-            width: 64px;
-            height: 64px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin: 0 auto 1rem;
-            font-size: 1.4rem;
-            border: 2px solid;
-        }
-
-        .flow-step:nth-child(1) .flow-node { background: rgba(212,168,67,0.12); border-color: var(--accent-gold); }
-        .flow-step:nth-child(2) .flow-node { background: rgba(59,130,246,0.12); border-color: var(--accent-blue); }
-        .flow-step:nth-child(3) .flow-node { background: rgba(20,184,166,0.12); border-color: var(--accent-teal); }
-        .flow-step:nth-child(4) .flow-node { background: rgba(16,185,129,0.12); border-color: var(--accent-emerald); }
-        .flow-step:nth-child(5) .flow-node { background: rgba(139,92,246,0.12); border-color: var(--accent-purple); }
-
-        .flow-step h4 {
-            font-size: 0.85rem;
-            font-weight: 700;
-            margin-bottom: 0.35rem;
-        }
-
-        .flow-step p {
-            font-size: 0.75rem;
-            color: var(--text-muted);
-            line-height: 1.5;
-            padding: 0 0.5rem;
-        }
-
-        /* ── Risks ── */
-        .risks-grid {
+        .examples-grid {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
-            gap: 1.5rem;
+            gap: 2rem;
             margin-top: 3rem;
         }
 
-        .risk-card {
+        .example-card {
             background: var(--bg-card);
             border: 1px solid var(--border-subtle);
             border-radius: 16px;
             padding: 2rem;
-            transition: all 0.3s;
+            transition: all 0.3s ease;
         }
 
-        .risk-card:hover {
-            border-color: rgba(244, 63, 94, 0.25);
-            background: var(--bg-card-hover);
+        .example-card:hover {
+            border-color: rgba(6, 214, 160, 0.3);
         }
 
-        .risk-card-header {
+        .example-header {
             display: flex;
             align-items: center;
-            gap: 0.75rem;
-            margin-bottom: 1rem;
+            gap: 1rem;
+            margin-bottom: 1.25rem;
         }
 
-        .risk-icon {
-            width: 36px;
-            height: 36px;
-            border-radius: 8px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: rgba(244, 63, 94, 0.1);
-            color: var(--accent-rose);
-            font-size: 1rem;
+        .example-flag {
+            font-size: 2rem;
+            line-height: 1;
         }
 
-        .risk-card h3 {
-            font-size: 1rem;
-            font-weight: 700;
+        .example-title h3 {
+            font-size: 1.15rem;
+            color: var(--text-primary);
+            margin-bottom: 0.25rem;
         }
 
-        .risk-card p {
-            font-size: 0.88rem;
+        .example-title span {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        .example-card p {
             color: var(--text-secondary);
-            line-height: 1.7;
+            font-size: 0.95rem;
+            line-height: 1.75;
         }
 
-        /* ── Measurement / Scorecard ── */
-        .scorecard {
-            background: var(--bg-secondary);
+        /* Process Section */
+        .process {
+            background: var(--bg-primary);
         }
 
-        .scorecard-grid {
+        .process-steps {
             display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 1.25rem;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 1rem;
             margin-top: 3rem;
         }
 
-        .scorecard-item {
-            background: var(--bg-card);
-            border: 1px solid var(--border-subtle);
-            border-radius: 12px;
-            padding: 1.75rem;
+        .process-step {
             text-align: center;
-            transition: all 0.3s;
+            position: relative;
         }
 
-        .scorecard-item:hover {
-            transform: translateY(-3px);
-            border-color: rgba(212, 168, 67, 0.2);
-            box-shadow: var(--shadow-glow);
-        }
-
-        .scorecard-icon {
+        .process-step::after {
+            content: '→';
+            position: absolute;
+            right: -0.75rem;
+            top: 2rem;
+            color: var(--text-muted);
             font-size: 1.5rem;
-            margin-bottom: 0.75rem;
         }
 
-        .scorecard-item h4 {
-            font-size: 0.85rem;
+        .process-step:last-child::after {
+            display: none;
+        }
+
+        .process-number {
+            width: 48px;
+            height: 48px;
+            background: var(--gradient-accent);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
             font-weight: 700;
-            margin-bottom: 0.4rem;
-            line-height: 1.3;
+            font-size: 1.25rem;
+            color: var(--bg-primary);
+            margin: 0 auto 1rem;
         }
 
-        .scorecard-item p {
-            font-size: 0.75rem;
+        .process-step h3 {
+            font-size: 0.95rem;
+            margin-bottom: 0.5rem;
+            color: var(--text-primary);
+        }
+
+        .process-step p {
+            font-size: 0.8rem;
             color: var(--text-muted);
             line-height: 1.5;
         }
 
-        /* ── Conclusion / CTA ── */
-        .conclusion {
-            text-align: center;
-            padding: 8rem 2rem;
-            position: relative;
-            overflow: hidden;
+        /* Factors Section */
+        .factors {
+            background: var(--bg-secondary);
         }
 
-        .conclusion-glow {
-            position: absolute;
-            bottom: -200px;
-            left: 50%;
-            transform: translateX(-50%);
-            width: 1000px;
-            height: 600px;
-            background: radial-gradient(ellipse, rgba(212, 168, 67, 0.05) 0%, transparent 70%);
-            pointer-events: none;
+        .factors-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
         }
 
-        .conclusion .section-title {
-            font-size: clamp(2rem, 4vw, 3.25rem);
+        .factor-category {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: 16px;
+            padding: 2rem;
+        }
+
+        .factor-category h3 {
+            font-size: 1.15rem;
             margin-bottom: 1.5rem;
+            color: var(--text-primary);
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .factor-category h3 span {
+            font-size: 1.25rem;
+        }
+
+        .factor-list {
+            list-style: none;
+        }
+
+        .factor-list li {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+            padding: 0.75rem 0;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .factor-list li:last-child {
+            border-bottom: none;
+        }
+
+        .factor-list li::before {
+            content: '•';
+            color: var(--accent-primary);
+            font-weight: 700;
+            min-width: 0.5rem;
+        }
+
+        .factor-list span {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        /* Policy Section */
+        .policy {
+            background: var(--bg-primary);
+        }
+
+        .policy-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.5rem;
+            margin-top: 3rem;
+        }
+
+        .policy-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: 16px;
+            padding: 2rem;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .policy-card:hover {
+            transform: translateY(-4px);
+            border-color: rgba(6, 214, 160, 0.3);
+        }
+
+        .policy-icon {
+            width: 56px;
+            height: 56px;
+            background: rgba(6, 214, 160, 0.1);
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.25rem;
+        }
+
+        .policy-icon svg {
+            width: 28px;
+            height: 28px;
+            stroke: var(--accent-primary);
+            fill: none;
+            stroke-width: 1.5;
+        }
+
+        .policy-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.75rem;
+            color: var(--text-primary);
+        }
+
+        .policy-card p {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            line-height: 1.6;
+        }
+
+        /* Conclusion Section */
+        .conclusion {
+            background: var(--gradient-hero);
+            text-align: center;
+        }
+
+        .conclusion-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .conclusion h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2rem, 4vw, 2.75rem);
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            line-height: 1.2;
         }
 
         .conclusion p {
             color: var(--text-secondary);
             font-size: 1.1rem;
             line-height: 1.85;
-            max-width: 700px;
-            margin: 0 auto 2.5rem;
-            font-weight: 300;
+            margin-bottom: 2.5rem;
         }
 
-        .phase-next {
+        .conclusion-cta {
             display: inline-flex;
             align-items: center;
             gap: 0.75rem;
             padding: 1rem 2rem;
-            border-radius: 12px;
-            border: 1px solid rgba(212, 168, 67, 0.3);
-            background: rgba(212, 168, 67, 0.06);
-            color: var(--accent-gold);
-            font-size: 0.9rem;
-            font-weight: 600;
+            background: var(--gradient-accent);
+            color: var(--bg-primary);
             text-decoration: none;
-            transition: all 0.3s;
+            font-weight: 600;
+            border-radius: 12px;
+            transition: all 0.3s ease;
         }
 
-        .phase-next:hover {
-            background: rgba(212, 168, 67, 0.12);
-            border-color: rgba(212, 168, 67, 0.5);
+        .conclusion-cta:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 30px rgba(6, 214, 160, 0.3);
         }
 
-        .phase-next svg {
-            width: 18px;
-            height: 18px;
-        }
-
-        /* ── Footer ── */
+        /* Footer */
         footer {
-            border-top: 1px solid var(--border-subtle);
+            background: var(--bg-secondary);
             padding: 3rem 2rem;
-            text-align: center;
+            border-top: 1px solid var(--border-subtle);
         }
 
-        footer p {
-            font-size: 0.8rem;
+        .footer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .footer-brand {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--text-primary);
+        }
+
+        .footer-brand-icon {
+            width: 28px;
+            height: 28px;
+            background: var(--gradient-accent);
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .footer-brand-icon svg {
+            width: 14px;
+            height: 14px;
+            stroke: var(--bg-primary);
+            fill: none;
+            stroke-width: 2;
+        }
+
+        .footer-text {
+            font-size: 0.85rem;
             color: var(--text-muted);
         }
 
-        footer a {
-            color: var(--accent-gold);
-            text-decoration: none;
-        }
-
-        /* ── Animations ── */
-        .reveal {
-            opacity: 0;
-            transform: translateY(30px);
-            transition: opacity 0.8s ease, transform 0.8s ease;
-        }
-
-        .reveal.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        /* ── Responsive ── */
+        /* Responsive */
         @media (max-width: 1024px) {
-            .hero-stats {
-                grid-template-columns: repeat(2, 1fr);
+            .process-steps {
+                grid-template-columns: repeat(3, 1fr);
             }
-
-            .theory-cards {
-                grid-template-columns: repeat(2, 1fr);
-            }
-
-            .executive-grid {
-                grid-template-columns: 1fr;
-                gap: 2rem;
-            }
-
-            .pillar {
-                grid-template-columns: 1fr;
-                gap: 2rem;
-            }
-
-            .pillar:nth-child(even) {
-                direction: ltr;
-            }
-
-            .diffusion-flow {
-                grid-template-columns: 1fr;
-                gap: 2rem;
-            }
-
-            .diffusion-flow::before {
+            .process-step:nth-child(4)::after,
+            .process-step:nth-child(5)::after {
                 display: none;
-            }
-
-            .scorecard-grid {
-                grid-template-columns: repeat(2, 1fr);
             }
         }
 
         @media (max-width: 768px) {
-            section { padding: 4rem 1.25rem; }
-
             .nav-links { display: none; }
-            .nav-mobile-toggle { display: block; }
-
-            .nav-links.open {
-                display: flex;
-                flex-direction: column;
-                position: absolute;
-                top: 72px;
-                left: 0;
-                right: 0;
-                background: rgba(10, 14, 26, 0.98);
-                backdrop-filter: blur(20px);
-                padding: 1rem;
-                border-bottom: 1px solid var(--border-subtle);
-            }
-
-            .hero { padding: 8rem 1.25rem 4rem; }
-
-            .hero-stats {
-                grid-template-columns: repeat(2, 1fr);
-            }
-
-            .theory-cards {
-                grid-template-columns: 1fr;
-            }
-
-            .risks-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .scorecard-grid {
-                grid-template-columns: 1fr;
-            }
-
-            .pillar-number { font-size: 3rem; }
-        }
-
-        /* ── Complementarity visual ── */
-        .complementarity-visual {
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
-        }
-
-        .comp-row {
-            display: flex;
-            align-items: center;
-            gap: 0.75rem;
-            font-size: 0.85rem;
-        }
-
-        .comp-label {
-            min-width: 100px;
-            font-weight: 600;
-            color: var(--text-secondary);
-            font-size: 0.78rem;
-        }
-
-        .comp-connector {
-            color: var(--accent-gold);
-            font-size: 1.1rem;
-            min-width: 24px;
-            text-align: center;
-        }
-
-        .comp-result {
-            color: var(--text-muted);
-            font-size: 0.78rem;
-        }
-
-        /* ── Sectors visual ── */
-        .sectors-visual {
-            display: flex;
-            flex-direction: column;
-            gap: 1.5rem;
-        }
-
-        .sector-row {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-        }
-
-        .sector-icon-wrap {
-            width: 44px;
-            height: 44px;
-            border-radius: 10px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.2rem;
-            flex-shrink: 0;
-        }
-
-        .sector-info h4 {
-            font-size: 0.9rem;
-            font-weight: 700;
-            margin-bottom: 0.15rem;
-        }
-
-        .sector-info p {
-            font-size: 0.78rem;
-            color: var(--text-muted);
-        }
-
-        .sector-arrow {
-            color: var(--text-muted);
-            font-size: 1.5rem;
-            text-align: center;
-            padding-left: 1.5rem;
+            .hero-stats { grid-template-columns: repeat(2, 1fr); }
+            .definition-grid { grid-template-columns: 1fr; gap: 2rem; }
+            .concepts-grid { grid-template-columns: 1fr; }
+            .theory-content { grid-template-columns: 1fr; }
+            .examples-grid { grid-template-columns: 1fr; }
+            .process-steps { grid-template-columns: 1fr; gap: 2rem; }
+            .process-step::after { display: none; }
+            .factors-grid { grid-template-columns: 1fr; }
+            .policy-grid { grid-template-columns: 1fr; }
+            .footer-inner { flex-direction: column; gap: 1rem; text-align: center; }
         }
     </style>
 </head>
@@ -1119,853 +923,454 @@
     <!-- Navigation -->
     <nav class="nav" id="nav">
         <div class="nav-inner">
-            <a href="#" class="nav-brand">Phase A <span>2025 &ndash; 2035</span></a>
-            <ul class="nav-links" id="navLinks">
-                <li><a href="#executive">Overview</a></li>
+            <a href="#" class="nav-brand">
+                <div class="nav-brand-icon">
+                    <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                </div>
+                Economic Diffusion
+            </a>
+            <ul class="nav-links">
+                <li><a href="#definition">Definition</a></li>
+                <li><a href="#concepts">Concepts</a></li>
                 <li><a href="#theory">Theory</a></li>
-                <li><a href="#timeline">Pathway</a></li>
-                <li><a href="#pillars">Pillars</a></li>
-                <li><a href="#diffusion">Diffusion</a></li>
-                <li><a href="#risks">Risks</a></li>
-                <li><a href="#scorecard">Metrics</a></li>
+                <li><a href="#examples">Examples</a></li>
+                <li><a href="#policy">Policy</a></li>
             </ul>
-            <button class="nav-mobile-toggle" id="navToggle" aria-label="Toggle navigation">&#9776;</button>
         </div>
     </nav>
 
-    <!-- Hero -->
-    <section class="hero" id="hero">
-        <div class="hero-bg-grid"></div>
-        <div class="hero-glow"></div>
-        <!-- Animated world connectivity SVG -->
-        <svg class="hero-map-svg" viewBox="0 0 1200 500" xmlns="http://www.w3.org/2000/svg">
-            <!-- Simplified world landmasses -->
-            <path d="M180 180 Q200 160 240 170 Q260 165 280 175 L290 200 Q270 220 250 225 Q230 230 210 220 Q190 210 180 195Z" fill="#d4a843" opacity="0.3"/>
-            <path d="M200 230 Q220 240 250 260 Q260 290 240 310 Q220 320 200 310 Q190 290 195 270Z" fill="#d4a843" opacity="0.25"/>
-            <path d="M500 120 Q540 100 600 110 Q660 105 700 115 Q740 120 760 140 L770 160 Q750 180 720 185 Q680 190 640 185 Q600 182 560 175 Q530 168 510 155Z" fill="#d4a843" opacity="0.3"/>
-            <path d="M550 190 Q570 195 590 210 Q610 230 600 250 Q580 260 560 252 Q545 240 545 220Z" fill="#d4a843" opacity="0.25"/>
-            <path d="M700 160 Q730 170 770 180 Q800 195 810 220 Q815 250 800 270 Q780 285 750 280 Q730 270 720 250 Q710 230 705 210 Q700 190 700 170Z" fill="#d4a843" opacity="0.3"/>
-            <path d="M820 180 Q860 170 900 180 Q930 195 920 230 Q910 260 880 270 Q850 275 830 260 Q815 240 815 210Z" fill="#d4a843" opacity="0.25"/>
-            <path d="M950 220 Q990 200 1040 220 Q1060 250 1040 280 Q1010 300 980 290 Q955 275 950 250Z" fill="#d4a843" opacity="0.2"/>
-            <!-- Connection lines between key cities -->
-            <line class="connection-line" x1="220" y1="200" x2="560" y2="220" stroke="#d4a843" stroke-width="1"/>
-            <line class="connection-line" x1="560" y1="220" x2="750" y2="200" stroke="#3b82f6" stroke-width="1"/>
-            <line class="connection-line" x1="750" y1="200" x2="870" y2="230" stroke="#14b8a6" stroke-width="1"/>
-            <line class="connection-line" x1="870" y1="230" x2="1000" y2="240" stroke="#d4a843" stroke-width="1"/>
-            <line class="connection-line" x1="220" y1="280" x2="560" y2="220" stroke="#3b82f6" stroke-width="1"/>
-            <line class="connection-line" x1="750" y1="200" x2="1000" y2="240" stroke="#8b5cf6" stroke-width="1"/>
-            <line class="connection-line" x1="220" y1="200" x2="220" y2="280" stroke="#14b8a6" stroke-width="1"/>
-            <line class="connection-line" x1="560" y1="220" x2="870" y2="230" stroke="#d4a843" stroke-width="1"/>
-            <!-- City nodes -->
-            <circle class="pulse-city" cx="220" cy="200" r="4" fill="#d4a843"/>
-            <circle class="pulse-city" cx="220" cy="280" r="4" fill="#3b82f6"/>
-            <circle class="pulse-city" cx="560" cy="220" r="4" fill="#14b8a6"/>
-            <circle class="pulse-city" cx="750" cy="200" r="4" fill="#d4a843"/>
-            <circle class="pulse-city" cx="870" cy="230" r="4" fill="#3b82f6"/>
-            <circle class="pulse-city" cx="1000" cy="240" r="4" fill="#8b5cf6"/>
-            <circle class="pulse-city" cx="780" cy="250" r="3" fill="#14b8a6"/>
-            <circle class="pulse-city" cx="600" cy="180" r="3" fill="#d4a843"/>
-        </svg>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-grid"></div>
         <div class="hero-content">
             <div class="hero-badge">
-                <span class="hero-badge-dot"></span>
-                Global Economic Development Framework
+                <span>Development Economics</span>
             </div>
-            <h1>Scaling, Integration &<br><span class="gold">Structural Reallocation</span></h1>
-            <p class="hero-subtitle">
-                The decisive decade for emerging economies to convert foundational reforms
-                into sustained productivity gains, market integration, and broad-based poverty reduction.
-            </p>
+            <h1>Economic <span>Diffusion</span></h1>
+            <p class="hero-subtitle">Understanding how innovations, technologies, and economic practices spread across economies, driving transformation and growth in developing nations.</p>
             <div class="hero-stats">
                 <div class="hero-stat">
-                    <div class="hero-stat-value">2025</div>
-                    <div class="hero-stat-label">Phase Start</div>
+                    <div class="hero-stat-value">1962</div>
+                    <div class="hero-stat-label">Rogers' Theory</div>
                 </div>
                 <div class="hero-stat">
-                    <div class="hero-stat-value">2035</div>
-                    <div class="hero-stat-label">Target Horizon</div>
+                    <div class="hero-stat-value">S-Curve</div>
+                    <div class="hero-stat-label">Adoption Pattern</div>
                 </div>
                 <div class="hero-stat">
-                    <div class="hero-stat-value">12</div>
-                    <div class="hero-stat-label">Strategic Pillars</div>
+                    <div class="hero-stat-value">5 Stages</div>
+                    <div class="hero-stat-label">Diffusion Process</div>
                 </div>
                 <div class="hero-stat">
-                    <div class="hero-stat-value">5+</div>
-                    <div class="hero-stat-label">Key Regions</div>
+                    <div class="hero-stat-value">+47%</div>
+                    <div class="hero-stat-label">GDP Impact</div>
                 </div>
             </div>
         </div>
-        <div class="hero-scroll-indicator">
-            Explore
-            <div class="arrow"></div>
-        </div>
-    </section>
-
-    <!-- Executive Summary -->
-    <section class="executive" id="executive">
-        <div class="container">
-            <div class="reveal">
-                <span class="section-label">Executive Summary</span>
-                <h2 class="section-title">The Execution Decade</h2>
-                <p class="section-subtitle">
-                    From foundational reforms to scalable, productivity-driven growth across emerging and developing economies.
-                </p>
-            </div>
-            <div class="executive-grid reveal">
-                <div class="executive-text">
-                    <p>
-                        Phase A (2025&ndash;2035) is the decade in which emerging economies convert foundational
-                        reforms into sustained productivity gains through scaling, market integration, and
-                        the reallocation of labor and capital toward higher-productivity activity.
-                    </p>
-                    <p>
-                        Coordinated reforms across energy, trade logistics, land systems, digital public
-                        infrastructure, and credit markets reduce the frictions that keep firms small,
-                        workers informal, and cities unproductive. When transaction costs, uncertainty,
-                        and input unreliability decline simultaneously, private investment becomes less
-                        risky and competitive pressure increases.
-                    </p>
-                    <p>
-                        By 2035, a successful Phase A yields integrated domestic markets, globally competitive
-                        clusters in tradables, improved urban productivity, and a broadening base of formal
-                        wage employment&mdash;setting the platform for compounding inclusion in the 2035&ndash;2050 period.
-                    </p>
-                </div>
-                <div class="executive-image">
-                    <img src="Design_a_highresolution_researchgrade_infographic__63a4093942.jpeg"
-                         alt="Phase A infographic showing global economic development pathways across emerging economies"
-                         loading="lazy">
-                </div>
-            </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="hero-scroll-arrow"></div>
         </div>
     </section>
 
-    <div class="divider"></div>
-
-    <!-- Theory of Change -->
-    <section id="theory">
+    <!-- Definition Section -->
+    <section class="definition" id="definition">
         <div class="container">
-            <div class="reveal">
-                <span class="section-label">Objectives & Theory of Change</span>
-                <h2 class="section-title">Complementary Reforms,<br>Nonlinear Gains</h2>
-                <p class="section-subtitle">
-                    The theory rests on complementarity: reforms unlock each other, producing compounding
-                    gains once multiple constraints are relaxed simultaneously.
-                </p>
-            </div>
-            <div class="theory-cards">
-                <div class="theory-card reveal">
-                    <div class="theory-card-icon icon-energy">
-                        <svg class="svg-icon" viewBox="0 0 24 24"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
-                    </div>
-                    <h3>Reliable Energy</h3>
-                    <p>Grid reliability improvements, smart metering, loss reduction, and diversified generation stabilize the cost and availability of power for industry.</p>
+            <span class="section-label">Core Concept</span>
+            <h2 class="section-title">What is Economic Diffusion?</h2>
+            <p class="section-subtitle">The mechanism by which new ideas, technologies, and practices spread through a society or economy over time.</p>
+            
+            <div class="definition-grid">
+                <div class="definition-text">
+                    <p>Economic diffusion refers to the process through which innovations—including technological advancements, managerial practices, financial instruments, and institutional reforms—spread from their origin point across different economic agents, sectors, and geographic regions. This spread is not automatic; it occurs through various channels including trade, investment, migration, communication, and imitation.</p>
+                    <p>In the context of development economics, diffusion plays a crucial role in explaining how less developed economies can catch up with more advanced ones. The theory recognizes that development is not simply about creating new innovations but also about effectively adopting and adapting innovations that have proven successful elsewhere. This process of adoption and adaptation can significantly accelerate economic progress in developing nations.</p>
                 </div>
-                <div class="theory-card reveal">
-                    <div class="theory-card-icon icon-trade">
-                        <svg class="svg-icon" viewBox="0 0 24 24"><path d="M2 20h20M5 20V10l3-6h8l3 6v10"/><path d="M9 20v-4h6v4"/><circle cx="12" cy="10" r="2"/></svg>
-                    </div>
-                    <h3>Trade & Logistics</h3>
-                    <p>Reduced port dwell times, streamlined customs, digitized clearance, improved multimodal transport, and expanded warehousing and cold-chain capacity.</p>
+                <div class="definition-card">
+                    <h3>Key Elements of Diffusion</h3>
+                    <ul class="definition-list">
+                        <li>
+                            <div class="definition-list-icon">
+                                <svg viewBox="0 0 24 24"><path d="M12 2v20M2 12h20"/></svg>
+                            </div>
+                            <span><strong>Innovation:</strong> New ideas, technologies, or practices that offer improved solutions</span>
+                        </li>
+                        <li>
+                            <div class="definition-list-icon">
+                                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/></svg>
+                            </div>
+                            <span><strong>Communication Channels:</strong> Methods by which information about innovations spreads</span>
+                        </li>
+                        <li>
+                            <div class="definition-list-icon">
+                                <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                            </div>
+                            <span><strong>Social System:</strong> The network of individuals and organizations adopting the innovation</span>
+                        </li>
+                        <li>
+                            <div class="definition-list-icon">
+                                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            </div>
+                            <span><strong>Time:</strong> The duration required for adoption across the system</span>
+                        </li>
+                    </ul>
                 </div>
-                <div class="theory-card reveal">
-                    <div class="theory-card-icon icon-land">
-                        <svg class="svg-icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 3v18"/><path d="M15 9v6"/><path d="M9 15h6"/></svg>
-                    </div>
-                    <h3>Land Systems</h3>
-                    <p>Digitized cadastres, titling systems, zoning clarity, and infrastructure-aligned planning that reduce disputes and enable investment at scale.</p>
-                </div>
-                <div class="theory-card reveal">
-                    <div class="theory-card-icon icon-digital">
-                        <svg class="svg-icon" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><circle cx="12" cy="10" r="0.5" fill="currentColor"/><path d="M7 10h0.01M17 10h0.01M12 7v0.01M12 13v0.01M9 8l0.01 0.01M15 12l0.01 0.01M9 12l0.01 0.01M15 8l0.01 0.01" stroke-width="2"/></svg>
-                    </div>
-                    <h3>Digital Public Infrastructure</h3>
-                    <p>Digital identity, payments rails, registries, and trade digitization shifting from pilot programs to nationwide operational capability.</p>
-                </div>
-                <div class="theory-card reveal">
-                    <div class="theory-card-icon icon-credit">
-                        <svg class="svg-icon" viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
-                    </div>
-                    <h3>Credit & SME Finance</h3>
-                    <p>Alternative data-driven underwriting, expanded access to productive credit, and stronger supervision frameworks for sustainable finance.</p>
-                </div>
-                <div class="theory-card reveal">
-                    <div class="theory-card-icon icon-firm">
-                        <svg class="svg-icon" viewBox="0 0 24 24"><path d="M3 21h18M5 21V7l8-4v18M13 21V7l6 2v12"/><path d="M9 9v.01M9 12v.01M9 15v.01M9 18v.01M17 11v.01M17 14v.01M17 17v.01"/></svg>
-                    </div>
-                    <h3>Firm Scaling</h3>
-                    <p>Lowering the fixed costs of formality and increasing the benefits of scaling so the &ldquo;missing middle&rdquo; of firms can emerge and grow.</p>
-                </div>
-            </div>
-
-            <!-- Complementarity network diagram -->
-            <div class="reveal" style="margin-top: 4rem;">
-                <div style="text-align: center; margin-bottom: 1.5rem;">
-                    <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.5rem;">The Complementarity Effect</h3>
-                    <p style="font-size: 0.88rem; color: var(--text-muted);">Reforms unlock each other &mdash; producing nonlinear gains when multiple constraints are relaxed simultaneously</p>
-                </div>
-                <svg viewBox="0 0 700 280" xmlns="http://www.w3.org/2000/svg" style="width: 100%; max-width: 700px; margin: 0 auto; display: block;">
-                    <!-- Connection lines (drawn first, behind nodes) -->
-                    <line x1="190" y1="70" x2="350" y2="50" stroke="#d4a843" stroke-width="1" opacity="0.3"/>
-                    <line x1="510" y1="70" x2="350" y2="50" stroke="#3b82f6" stroke-width="1" opacity="0.3"/>
-                    <line x1="190" y1="70" x2="120" y2="200" stroke="#f97316" stroke-width="1" opacity="0.3"/>
-                    <line x1="510" y1="70" x2="580" y2="200" stroke="#14b8a6" stroke-width="1" opacity="0.3"/>
-                    <line x1="120" y1="200" x2="350" y2="240" stroke="#10b981" stroke-width="1" opacity="0.3"/>
-                    <line x1="580" y1="200" x2="350" y2="240" stroke="#8b5cf6" stroke-width="1" opacity="0.3"/>
-                    <line x1="190" y1="70" x2="580" y2="200" stroke="#d4a843" stroke-width="0.5" opacity="0.15" stroke-dasharray="4 4"/>
-                    <line x1="510" y1="70" x2="120" y2="200" stroke="#3b82f6" stroke-width="0.5" opacity="0.15" stroke-dasharray="4 4"/>
-                    <line x1="350" y1="50" x2="350" y2="240" stroke="#d4a843" stroke-width="0.5" opacity="0.15" stroke-dasharray="4 4"/>
-                    <line x1="350" y1="50" x2="120" y2="200" stroke="#14b8a6" stroke-width="0.5" opacity="0.15" stroke-dasharray="4 4"/>
-                    <line x1="350" y1="50" x2="580" y2="200" stroke="#f97316" stroke-width="0.5" opacity="0.15" stroke-dasharray="4 4"/>
-                    <line x1="190" y1="70" x2="350" y2="240" stroke="#10b981" stroke-width="0.5" opacity="0.15" stroke-dasharray="4 4"/>
-                    <line x1="510" y1="70" x2="350" y2="240" stroke="#8b5cf6" stroke-width="0.5" opacity="0.15" stroke-dasharray="4 4"/>
-
-                    <!-- Nodes -->
-                    <g>
-                        <circle cx="350" cy="50" r="28" fill="#0a0e1a" stroke="#d4a843" stroke-width="1.5"/>
-                        <text x="350" y="46" text-anchor="middle" fill="#d4a843" font-size="10" font-weight="700" font-family="Inter, sans-serif">Digital</text>
-                        <text x="350" y="58" text-anchor="middle" fill="#d4a843" font-size="10" font-weight="700" font-family="Inter, sans-serif">Infra</text>
-                    </g>
-                    <g>
-                        <circle cx="190" cy="70" r="28" fill="#0a0e1a" stroke="#f97316" stroke-width="1.5"/>
-                        <text x="190" y="74" text-anchor="middle" fill="#f97316" font-size="10" font-weight="700" font-family="Inter, sans-serif">Energy</text>
-                    </g>
-                    <g>
-                        <circle cx="510" cy="70" r="28" fill="#0a0e1a" stroke="#3b82f6" stroke-width="1.5"/>
-                        <text x="510" y="74" text-anchor="middle" fill="#3b82f6" font-size="10" font-weight="700" font-family="Inter, sans-serif">Trade</text>
-                    </g>
-                    <g>
-                        <circle cx="120" cy="200" r="28" fill="#0a0e1a" stroke="#10b981" stroke-width="1.5"/>
-                        <text x="120" y="204" text-anchor="middle" fill="#10b981" font-size="10" font-weight="700" font-family="Inter, sans-serif">Land</text>
-                    </g>
-                    <g>
-                        <circle cx="580" cy="200" r="28" fill="#0a0e1a" stroke="#14b8a6" stroke-width="1.5"/>
-                        <text x="580" y="204" text-anchor="middle" fill="#14b8a6" font-size="10" font-weight="700" font-family="Inter, sans-serif">Credit</text>
-                    </g>
-                    <g>
-                        <circle cx="350" cy="240" r="32" fill="#0a0e1a" stroke="#d4a843" stroke-width="2"/>
-                        <text x="350" y="236" text-anchor="middle" fill="#d4a843" font-size="10" font-weight="700" font-family="Inter, sans-serif">Firm</text>
-                        <text x="350" y="248" text-anchor="middle" fill="#d4a843" font-size="10" font-weight="700" font-family="Inter, sans-serif">Growth</text>
-                    </g>
-
-                    <!-- Animated pulses along connections -->
-                    <circle r="3" fill="#d4a843" opacity="0.8">
-                        <animateMotion dur="4s" repeatCount="indefinite" path="M190,70 L350,240"/>
-                    </circle>
-                    <circle r="3" fill="#3b82f6" opacity="0.8">
-                        <animateMotion dur="4.5s" repeatCount="indefinite" path="M510,70 L350,240"/>
-                    </circle>
-                    <circle r="3" fill="#10b981" opacity="0.8">
-                        <animateMotion dur="3.5s" repeatCount="indefinite" path="M120,200 L350,240"/>
-                    </circle>
-                    <circle r="3" fill="#14b8a6" opacity="0.8">
-                        <animateMotion dur="5s" repeatCount="indefinite" path="M580,200 L350,240"/>
-                    </circle>
-                    <circle r="3" fill="#f97316" opacity="0.8">
-                        <animateMotion dur="3.8s" repeatCount="indefinite" path="M350,50 L350,240"/>
-                    </circle>
-                </svg>
             </div>
         </div>
     </section>
 
-    <!-- Macro Pathway Timeline -->
-    <section class="timeline-section" id="timeline">
+    <!-- Core Concepts Section -->
+    <section class="concepts" id="concepts">
         <div class="container">
-            <div class="reveal">
-                <span class="section-label">Macro Pathway</span>
-                <h2 class="section-title">From Platform Build-Out<br>to Productive Scaling</h2>
-                <p class="section-subtitle">
-                    Shifting from pilot programs to nationwide operational capability,
-                    connecting identifiers to registries, payments to compliance, and land systems to credit.
-                </p>
+            <span class="section-label">Framework</span>
+            <h2 class="section-title">Core Concepts in Diffusion Theory</h2>
+            <p class="section-subtitle">Understanding the fundamental building blocks that explain how innovations spread through economies.</p>
+            
+            <div class="concepts-grid">
+                <div class="concept-card">
+                    <div class="concept-icon green">📈</div>
+                    <h3>S-Curve Adoption</h3>
+                    <p>Diffusion typically follows an S-curve pattern: slow initial adoption, rapid growth during the takeoff phase, and eventual saturation. This pattern reflects the psychological and social dynamics of accepting new innovations.</p>
+                </div>
+                <div class="concept-card">
+                    <div class="concept-icon blue">👥</div>
+                    <h3>Adopter Categories</h3>
+                    <p>Populations divide into innovators (2.5%), early adopters (13.5%), early majority (34%), late majority (34%), and laggards (16%). Each group has distinct characteristics affecting diffusion speed.</p>
+                </div>
+                <div class="concept-card">
+                    <div class="concept-icon pink">🔄</div>
+                    <h3>Reinvention</h3>
+                    <p>Innovations often get modified during the diffusion process as adopters adapt them to local contexts. This reinvention can enhance or hinder adoption depending on how well the innovation fits local needs.</p>
+                </div>
+                <div class="concept-card">
+                    <div class="concept-icon green">🌐</div>
+                    <h3>Network Effects</h3>
+                    <p>The value of an innovation often increases with the number of adopters, creating positive feedback loops that accelerate diffusion once a critical mass is reached.</p>
+                </div>
+                <div class="concept-card">
+                    <div class="concept-icon blue">📡</div>
+                    <h3>Knowledge Spillovers</h3>
+                    <p>Diffusion generates external benefits as knowledge spreads between actors. These spillovers create social returns that often exceed private returns, justifying public intervention.</p>
+                </div>
+                <div class="concept-card">
+                    <div class="concept-icon pink">⚡</div>
+                    <h3>Technology Transfer</h3>
+                    <p>The intentional movement of technology across borders through foreign direct investment, licensing, technical assistance, and imitation—key mechanisms for developing economies.</p>
+                </div>
             </div>
-            <div class="timeline reveal">
+        </div>
+    </section>
+
+    <!-- Theory Section -->
+    <section class="theory" id="theory">
+        <div class="container">
+            <span class="section-label">Academic Foundation</span>
+            <h2 class="section-title">Theoretical Foundations</h2>
+            
+            <div class="theory-content">
+                <div class="theory-main">
+                    <h3>Schumpeterian Growth Theory</h3>
+                    <p>Joseph Schumpeter's theory of economic development (1912) established the foundation for understanding diffusion as a key driver of economic growth. He argued that economic development occurs through "creative destruction"—the continuous process by which new innovations replace existing technologies and practices.</p>
+                    <p>In this framework, entrepreneurs play a crucial role in introducing innovations, while diffusion mechanisms ensure these innovations spread throughout the economy. Schumpeter distinguished between invention (creating something new) and innovation (putting new ideas into practice), emphasizing that economic impact comes primarily through the latter.</p>
+                    
+                    <h3>Everett Rogers' Diffusion of Innovations</h3>
+                    <p>Everett Rogers' seminal work (1962, 2003) systematized the study of diffusion across disciplines. His model identifies five stages: knowledge, persuasion, decision, implementation, and confirmation. This framework has been extensively applied to technology adoption in developing countries, from agricultural innovations to mobile banking.</p>
+                </div>
+                <div class="theory-sidebar">
+                    <div class="theory-card">
+                        <h4>Key Theorists</h4>
+                        <p>Schumpeter (1912), Rogers (1962), Lucas (1988), Aghion & Howitt (1992)</p>
+                    </div>
+                    <div class="theory-card">
+                        <h4>Core Insight</h4>
+                        <p>Diffusion is not passive—it requires active communication, trust-building, and often institutional support.</p>
+                    </div>
+                    <div class="theory-card">
+                        <h4>Development Link</h4>
+                        <p>Countries that effectively diffuse innovations tend to grow faster and achieve higher living standards.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Historical Timeline -->
+    <section class="timeline-section" id="history">
+        <div class="container">
+            <span class="section-label">Evolution</span>
+            <h2 class="section-title">Historical Development of Diffusion Thinking</h2>
+            
+            <div class="timeline">
                 <div class="timeline-item">
                     <div class="timeline-dot"></div>
-                    <div class="timeline-year">2025 &ndash; 2028 &middot; Foundation Lock-In</div>
-                    <h3 class="timeline-title">Systems Integration</h3>
-                    <p class="timeline-text">
-                        Early infrastructure becomes a system: identifiers link to registries, payments link to
-                        tax and compliance, customs digitization links to ports and warehousing, and land
-                        systems link to credit underwriting and urban planning.
-                    </p>
+                    <h3>Gabriel Tarde's Laws of Imitation</h3>
+                    <div class="period">1903</div>
+                    <p>French sociologist Gabriel Tarde published "The Laws of Imitation," establishing early principles of how new ideas spread through society through imitation of early adopters.</p>
                 </div>
                 <div class="timeline-item">
                     <div class="timeline-dot"></div>
-                    <div class="timeline-year">2028 &ndash; 2032 &middot; Scaling Phase</div>
-                    <h3 class="timeline-title">Tradable Sector Expansion</h3>
-                    <p class="timeline-text">
-                        Movement from consumption-led or commodity-led growth toward a balanced mix
-                        where tradable sectors and productivity-enhancing services expand. Rising contribution
-                        of tradable value added and improving export complexity.
-                    </p>
+                    <h3>Schumpeter's Creative Destruction</h3>
+                    <div class="period">1912</div>
+                    <p>Joseph Schumpeter introduced the concept of innovation as the engine of economic development, emphasizing the role of entrepreneurs in driving cyclical economic change.</p>
                 </div>
                 <div class="timeline-item">
                     <div class="timeline-dot"></div>
-                    <div class="timeline-year">2032 &ndash; 2035 &middot; Diffusion Phase</div>
-                    <h3 class="timeline-title">Broad-Based Productivity Gains</h3>
-                    <p class="timeline-text">
-                        Productivity spillovers from leading cities and clusters into secondary cities,
-                        peri-urban regions, and connected rural economies via logistics, digital connectivity,
-                        and expanding supply chains. Formal employment share rises structurally.
-                    </p>
+                    <h3>Diffusion of Innovations Theory</h3>
+                    <div class="period">1962</div>
+                    <p>Everett Rogers published the first edition of "Diffusion of Innovations," creating a comprehensive framework that would become the standard in diffusion research.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <h3>Endogenous Growth Theory</h3>
+                    <div class="period">1986-1990</div>
+                    <p>Paul Romer and Robert Lucas developed endogenous growth theory, formalizing how knowledge spillovers and diffusion drive long-term economic growth.</p>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <h3>Digital Diffusion Era</h3>
+                    <div class="period">2000s-Present</div>
+                    <p>Research expanded to examine diffusion of digital technologies, mobile phones, internet, and now AI in developing economies, with new patterns emerging.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <div class="divider"></div>
-
-    <!-- Core Pillars Deep Dive -->
-    <section id="pillars">
+    <!-- Examples Section -->
+    <section class="examples" id="examples">
         <div class="container">
-            <div class="reveal">
-                <span class="section-label">Core Pillars</span>
-                <h2 class="section-title">Structural Transformation<br>in Practice</h2>
-                <p class="section-subtitle">
-                    Sequenced upgrading across agriculture, manufacturing, services, urban systems,
-                    energy, and finance.
-                </p>
-            </div>
-
-            <div class="pillars">
-                <!-- Pillar 1: Sectoral Dynamics -->
-                <div class="pillar reveal">
-                    <div>
-                        <div class="pillar-number">01</div>
-                        <h3 class="pillar-title">Sectoral Dynamics:<br>Sequenced Upgrading</h3>
-                        <p class="pillar-text">
-                            Agricultural modernization raises productivity and releases labor. Light manufacturing
-                            provides a ladder for large-scale job absorption and export learning. Modern services
-                            expand alongside growing firms, reinforcing productivity across the economy.
-                        </p>
-                        <ul class="pillar-highlights">
-                            <li>Agriculture: productivity gains, value addition, and agro-processing linkages</li>
-                            <li>Manufacturing: industrialization, capability building, and export diversification</li>
-                            <li>Services: logistics, finance, ICT-enabled and business services scaling</li>
-                            <li>Avoiding premature deindustrialization into low-productivity informal services</li>
-                        </ul>
-                    </div>
-                    <div class="pillar-visual">
-                        <div class="sectors-visual">
-                            <div class="sector-row">
-                                <div class="sector-icon-wrap icon-energy">
-                                    <svg class="svg-icon" viewBox="0 0 24 24"><path d="M12 2a7 7 0 00-7 7c0 3 2 5 3 7h8c1-2 3-4 3-7a7 7 0 00-7-7z"/><path d="M9 16v2a3 3 0 006 0v-2"/><path d="M12 2v3M4.22 7.22l2.12 2.12M1 14h3M19.78 7.22l-2.12 2.12M23 14h-3"/></svg>
-                                </div>
-                                <div class="sector-info">
-                                    <h4>Agriculture</h4>
-                                    <p>Modernization & labor release</p>
-                                </div>
-                            </div>
-                            <div class="sector-arrow">
-                                <svg width="24" height="32" viewBox="0 0 24 32" fill="none" stroke="var(--text-muted)" stroke-width="1.5"><path d="M12 2v24M6 20l6 6 6-6"/></svg>
-                            </div>
-                            <div class="sector-row">
-                                <div class="sector-icon-wrap icon-trade">
-                                    <svg class="svg-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
-                                </div>
-                                <div class="sector-info">
-                                    <h4>Light Manufacturing</h4>
-                                    <p>Job absorption & export learning</p>
-                                </div>
-                            </div>
-                            <div class="sector-arrow">
-                                <svg width="24" height="32" viewBox="0 0 24 32" fill="none" stroke="var(--text-muted)" stroke-width="1.5"><path d="M12 2v24M6 20l6 6 6-6"/></svg>
-                            </div>
-                            <div class="sector-row">
-                                <div class="sector-icon-wrap icon-digital">
-                                    <svg class="svg-icon" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-                                </div>
-                                <div class="sector-info">
-                                    <h4>Modern Services</h4>
-                                    <p>Productivity reinforcement across economy</p>
-                                </div>
-                            </div>
+            <span class="section-label">Real World</span>
+            <h2 class="section-title">Case Studies in Economic Diffusion</h2>
+            <p class="section-subtitle">Historical and contemporary examples demonstrating how diffusion has shaped economic development.</p>
+            
+            <div class="examples-grid">
+                <div class="example-card">
+                    <div class="example-header">
+                        <span class="example-flag">🌾</span>
+                        <div class="example-title">
+                            <h3>Green Revolution Diffusion</h3>
+                            <span>1960s-1980s | Asia & Latin America</span>
                         </div>
                     </div>
+                    <p>High-yield wheat and rice varieties developed in Mexico and the Philippines diffused across Asia, transforming agricultural productivity. International agricultural research centers (CIMMYT, IRRI) and extension services facilitated this diffusion, contributing to dramatic yield increases and poverty reduction in India, China, and Southeast Asia.</p>
                 </div>
-
-                <!-- Pillar 2: Market Integration -->
-                <div class="pillar reveal">
-                    <div>
-                        <div class="pillar-number">02</div>
-                        <h3 class="pillar-title">Market Integration:<br>Reducing Frictions</h3>
-                        <p class="pillar-text">
-                            Integration operates on two levels: international trade and domestic market connectivity.
-                            As firms gain access to national and regional markets, competition amplifies, driving
-                            quality standardization and skilled labor demand.
-                        </p>
-                        <ul class="pillar-highlights">
-                            <li>International: port efficiency, streamlined customs, digitized clearance</li>
-                            <li>Domestic: transport links, reliable power distribution, interoperable payments</li>
-                            <li>Unified business and land registries reducing cross-regional operating costs</li>
-                            <li>Expanded market size creating incentives for better management and equipment investment</li>
-                        </ul>
-                    </div>
-                    <div class="pillar-visual">
-                        <div class="pillar-visual-bars">
-                            <div>
-                                <div class="bar-item-label">Port Dwell Time Reduction</div>
-                                <div class="bar-track"><div class="bar-fill gold" data-width="85%"></div></div>
-                            </div>
-                            <div>
-                                <div class="bar-item-label">Customs Digitization</div>
-                                <div class="bar-track"><div class="bar-fill blue" data-width="75%"></div></div>
-                            </div>
-                            <div>
-                                <div class="bar-item-label">Domestic Transport Links</div>
-                                <div class="bar-track"><div class="bar-fill teal" data-width="70%"></div></div>
-                            </div>
-                            <div>
-                                <div class="bar-item-label">Payment Interoperability</div>
-                                <div class="bar-track"><div class="bar-fill emerald" data-width="80%"></div></div>
-                            </div>
-                            <div>
-                                <div class="bar-item-label">Registry Unification</div>
-                                <div class="bar-track"><div class="bar-fill purple" data-width="60%"></div></div>
-                            </div>
+                <div class="example-card">
+                    <div class="example-header">
+                        <span class="example-flag">📱</span>
+                        <div class="example-title">
+                            <h3>Mobile Money in East Africa</h3>
+                            <span>2007-Present | Kenya, Tanzania, Uganda</span>
                         </div>
                     </div>
+                    <p>M-Pesa's success in Kenya demonstrated how mobile money could diffuse rapidly in developing economies with limited banking infrastructure. The innovation diffused across East Africa and inspired similar systems globally, with diffusion加速ated by peer networks and agent expansion strategies.</p>
                 </div>
-
-                <!-- Pillar 3: Firm Scaling -->
-                <div class="pillar reveal">
-                    <div>
-                        <div class="pillar-number">03</div>
-                        <h3 class="pillar-title">Firm Scaling &<br>Formalization</h3>
-                        <p class="pillar-text">
-                            Digital registries, business licensing, and interoperable payments reduce compliance friction.
-                            Combined with predictable land tenure, improved logistics, reliable power, and credit
-                            infrastructure, these conditions allow the &ldquo;missing middle&rdquo; of firms to emerge.
-                        </p>
-                        <ul class="pillar-highlights">
-                            <li>Digital registries reducing fixed costs of formality</li>
-                            <li>State as platform: reducing uncertainty rather than creating bottlenecks</li>
-                            <li>Factor markets: predictable land, reliable power, working capital access</li>
-                            <li>Enabling the &ldquo;missing middle&rdquo; of firms to scale and survive</li>
-                        </ul>
-                    </div>
-                    <div class="pillar-visual">
-                        <div class="complementarity-visual">
-                            <div class="comp-row">
-                                <span class="comp-label">Registries</span>
-                                <span class="comp-connector">+</span>
-                                <span class="comp-label">Payments</span>
-                                <span class="comp-connector">&rarr;</span>
-                                <span class="comp-result">Lower compliance friction</span>
-                            </div>
-                            <div class="comp-row">
-                                <span class="comp-label">Land tenure</span>
-                                <span class="comp-connector">+</span>
-                                <span class="comp-label">Credit</span>
-                                <span class="comp-connector">&rarr;</span>
-                                <span class="comp-result">Collateral-backed investment</span>
-                            </div>
-                            <div class="comp-row">
-                                <span class="comp-label">Logistics</span>
-                                <span class="comp-connector">+</span>
-                                <span class="comp-label">Power</span>
-                                <span class="comp-connector">&rarr;</span>
-                                <span class="comp-result">Scalable production</span>
-                            </div>
-                            <div class="comp-row">
-                                <span class="comp-label">All combined</span>
-                                <span class="comp-connector">=</span>
-                                <span class="comp-result" style="color: var(--accent-gold); font-weight: 600;">Missing middle firms emerge</span>
-                            </div>
+                <div class="example-card">
+                    <div class="example-header">
+                        <span class="example-flag">🏭</span>
+                        <div class="example-title">
+                            <h3>Industrial Cluster Diffusion</h3>
+                            <span>1970s-2000s | East Asia</span>
                         </div>
                     </div>
+                    <p>Japanese production techniques and industrial organization diffused to South Korea, Taiwan, and later China through FDI, supply chain relationships, and managerial imitation. This diffusion of "lean manufacturing" transformed industrial capabilities across the region.</p>
                 </div>
-
-                <!-- Pillar 4: Urban Productivity -->
-                <div class="pillar reveal">
-                    <div>
-                        <div class="pillar-number">04</div>
-                        <h3 class="pillar-title">Urban Productivity &<br>Land Systems</h3>
-                        <p class="pillar-text">
-                            Cities are the physical engines of Phase A, concentrating labor, firms, infrastructure,
-                            and knowledge spillovers. Land formalization links directly to finance&mdash;when collateral
-                            can be verified, lending risk declines and long-term capital becomes viable.
-                        </p>
-                        <ul class="pillar-highlights">
-                            <li>Digitized cadastres and titling systems reducing land disputes</li>
-                            <li>Zoning clarity and infrastructure-aligned urban planning</li>
-                            <li>Converting urbanization into productivity rather than congestion</li>
-                            <li>SME and household asset-building for inclusive diffusion</li>
-                        </ul>
-                    </div>
-                    <div class="pillar-visual">
-                        <div class="pillar-visual-stat">
-                            <svg width="200" height="120" viewBox="0 0 200 120" fill="none" xmlns="http://www.w3.org/2000/svg" style="margin: 0 auto 1.5rem; display: block;">
-                                <!-- City skyline -->
-                                <rect x="20" y="50" width="20" height="70" rx="2" fill="#10b981" opacity="0.3"/>
-                                <rect x="25" y="55" width="4" height="4" rx="0.5" fill="#10b981" opacity="0.6"/>
-                                <rect x="31" y="55" width="4" height="4" rx="0.5" fill="#10b981" opacity="0.6"/>
-                                <rect x="25" y="62" width="4" height="4" rx="0.5" fill="#10b981" opacity="0.6"/>
-                                <rect x="31" y="62" width="4" height="4" rx="0.5" fill="#10b981" opacity="0.6"/>
-                                <rect x="45" y="30" width="25" height="90" rx="2" fill="#10b981" opacity="0.4"/>
-                                <rect x="50" y="35" width="4" height="4" rx="0.5" fill="#10b981" opacity="0.7"/>
-                                <rect x="56" y="35" width="4" height="4" rx="0.5" fill="#10b981" opacity="0.7"/>
-                                <rect x="62" y="35" width="4" height="4" rx="0.5" fill="#10b981" opacity="0.7"/>
-                                <rect x="50" y="43" width="4" height="4" rx="0.5" fill="#10b981" opacity="0.7"/>
-                                <rect x="56" y="43" width="4" height="4" rx="0.5" fill="#10b981" opacity="0.7"/>
-                                <rect x="62" y="43" width="4" height="4" rx="0.5" fill="#10b981" opacity="0.7"/>
-                                <rect x="50" y="51" width="4" height="4" rx="0.5" fill="#10b981" opacity="0.7"/>
-                                <rect x="56" y="51" width="4" height="4" rx="0.5" fill="#10b981" opacity="0.7"/>
-                                <rect x="75" y="15" width="30" height="105" rx="2" fill="#d4a843" opacity="0.35"/>
-                                <rect x="80" y="20" width="4" height="6" rx="0.5" fill="#d4a843" opacity="0.7"/>
-                                <rect x="87" y="20" width="4" height="6" rx="0.5" fill="#d4a843" opacity="0.7"/>
-                                <rect x="94" y="20" width="4" height="6" rx="0.5" fill="#d4a843" opacity="0.7"/>
-                                <rect x="80" y="30" width="4" height="6" rx="0.5" fill="#d4a843" opacity="0.7"/>
-                                <rect x="87" y="30" width="4" height="6" rx="0.5" fill="#d4a843" opacity="0.7"/>
-                                <rect x="94" y="30" width="4" height="6" rx="0.5" fill="#d4a843" opacity="0.7"/>
-                                <rect x="110" y="40" width="22" height="80" rx="2" fill="#3b82f6" opacity="0.3"/>
-                                <rect x="115" y="45" width="4" height="4" rx="0.5" fill="#3b82f6" opacity="0.6"/>
-                                <rect x="121" y="45" width="4" height="4" rx="0.5" fill="#3b82f6" opacity="0.6"/>
-                                <rect x="115" y="53" width="4" height="4" rx="0.5" fill="#3b82f6" opacity="0.6"/>
-                                <rect x="121" y="53" width="4" height="4" rx="0.5" fill="#3b82f6" opacity="0.6"/>
-                                <rect x="137" y="55" width="18" height="65" rx="2" fill="#14b8a6" opacity="0.3"/>
-                                <rect x="142" y="60" width="3" height="3" rx="0.5" fill="#14b8a6" opacity="0.6"/>
-                                <rect x="148" y="60" width="3" height="3" rx="0.5" fill="#14b8a6" opacity="0.6"/>
-                                <rect x="160" y="65" width="20" height="55" rx="2" fill="#8b5cf6" opacity="0.25"/>
-                                <!-- Ground line -->
-                                <line x1="10" y1="120" x2="190" y2="120" stroke="#10b981" stroke-width="1" opacity="0.4"/>
-                            </svg>
-                            <p style="font-size: 1.1rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.5rem;">Cities as Growth Engines</p>
-                            <p class="stat-desc">Productive urbanization requires land formalization, zoning clarity, and infrastructure-aligned planning to convert density into economic output.</p>
+                <div class="example-card">
+                    <div class="example-header">
+                        <span class="example-flag">💡</span>
+                        <div class="example-title">
+                            <h3>Solar PV Diffusion</h3>
+                            <span>2000s-Present | Global</span>
                         </div>
                     </div>
-                </div>
-
-                <!-- Pillar 5: Energy -->
-                <div class="pillar reveal">
-                    <div>
-                        <div class="pillar-number">05</div>
-                        <h3 class="pillar-title">Energy Reliability as a<br>Growth Multiplier</h3>
-                        <p class="pillar-text">
-                            Reliable electricity is a productivity technology. Outage frequency and voltage instability
-                            translate into lost output, damaged equipment, and higher costs. Energy reliability interacts
-                            with every other Phase A lever&mdash;without it, credit-funded investment underperforms and firms remain reluctant to scale.
-                        </p>
-                        <ul class="pillar-highlights">
-                            <li>Grid reliability improvements and smart metering</li>
-                            <li>Transmission and distribution loss reduction</li>
-                            <li>Diversified generation for cost-effective, resilient power</li>
-                            <li>Decarbonization aligned with industrial load planning</li>
-                        </ul>
-                    </div>
-                    <div class="pillar-visual">
-                        <div class="pillar-visual-bars">
-                            <div>
-                                <div class="bar-item-label">Grid Reliability</div>
-                                <div class="bar-track"><div class="bar-fill orange" data-width="90%"></div></div>
-                            </div>
-                            <div>
-                                <div class="bar-item-label">Loss Reduction</div>
-                                <div class="bar-track"><div class="bar-fill gold" data-width="72%"></div></div>
-                            </div>
-                            <div>
-                                <div class="bar-item-label">Smart Metering</div>
-                                <div class="bar-track"><div class="bar-fill teal" data-width="65%"></div></div>
-                            </div>
-                            <div>
-                                <div class="bar-item-label">Generation Diversification</div>
-                                <div class="bar-track"><div class="bar-fill blue" data-width="78%"></div></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Pillar 6: Credit -->
-                <div class="pillar reveal">
-                    <div>
-                        <div class="pillar-number">06</div>
-                        <h3 class="pillar-title">Credit Deepening &<br>SME Finance</h3>
-                        <p class="pillar-text">
-                            The objective is not simply higher credit-to-GDP, but better allocation: more finance
-                            reaching high-potential firms, fewer politically directed loans, lower default rates,
-                            and more long-term funding for productive capacity.
-                        </p>
-                        <ul class="pillar-highlights">
-                            <li>Digital infrastructure lowering underwriting costs</li>
-                            <li>Alternative data expanding access to productive credit</li>
-                            <li>Strong supervision, consumer protection, and insolvency frameworks</li>
-                            <li>Productive investment over consumption bubbles and speculation</li>
-                        </ul>
-                    </div>
-                    <div class="pillar-visual">
-                        <div class="complementarity-visual">
-                            <div class="comp-row">
-                                <span class="comp-label">Digital data</span>
-                                <span class="comp-connector">&rarr;</span>
-                                <span class="comp-result">Lower underwriting costs</span>
-                            </div>
-                            <div class="comp-row">
-                                <span class="comp-label">Risk assessment</span>
-                                <span class="comp-connector">&rarr;</span>
-                                <span class="comp-result">Lower default rates</span>
-                            </div>
-                            <div class="comp-row">
-                                <span class="comp-label">Supervision</span>
-                                <span class="comp-connector">&rarr;</span>
-                                <span class="comp-result">Consumer protection</span>
-                            </div>
-                            <div class="comp-row">
-                                <span class="comp-label">Allocation</span>
-                                <span class="comp-connector">&rarr;</span>
-                                <span class="comp-result" style="color: var(--accent-gold); font-weight: 600;">Productive capacity, not speculation</span>
-                            </div>
-                        </div>
-                    </div>
+                    <p>Solar photovoltaic technology has diffused from early adopters in Germany and Japan to become globally widespread. Learning-by-doing effects, government incentives, and falling costs accelerated diffusion, with developing countries now leading in solar adoption.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Diffusion & Poverty Reduction -->
-    <section class="diffusion" id="diffusion">
+    <!-- Process Section -->
+    <section class="process" id="process">
         <div class="container">
-            <div class="reveal">
-                <span class="section-label">Poverty Reduction & Diffusion</span>
-                <h2 class="section-title">Productivity-Led Inclusion,<br>Not Enclave Growth</h2>
-                <p class="section-subtitle">
-                    Success is defined by productivity spillovers from leading cities into secondary cities,
-                    peri-urban regions, and connected rural economies. Broad-based prosperity, not concentration.
-                </p>
-            </div>
-            <div class="diffusion-flow reveal">
-                <div class="flow-step">
-                    <div class="flow-node">
-                        <svg class="svg-icon-xl" viewBox="0 0 24 24" stroke="var(--accent-gold)" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l8-4v18M13 21V7l6 2v12"/></svg>
-                    </div>
-                    <h4>Firms Scale</h4>
-                    <p>Tradable sectors expand with rising investment and exports</p>
+            <span class="section-label">Mechanism</span>
+            <h2 class="section-title">The Five Stages of Diffusion</h2>
+            <p class="section-subtitle">How innovations spread through an economic system over time.</p>
+            
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="process-number">1</div>
+                    <h3>Knowledge</h3>
+                    <p>Awareness of innovation exists; potential adopters learn about its existence and benefits</p>
                 </div>
-                <div class="flow-step">
-                    <div class="flow-node">
-                        <svg class="svg-icon-xl" viewBox="0 0 24 24" stroke="var(--accent-blue)" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
-                    </div>
-                    <h4>Jobs Formalize</h4>
-                    <p>Wage employment rises and earnings stabilize</p>
+                <div class="process-step">
+                    <div class="process-number">2</div>
+                    <h3>Persuasion</h3>
+                    <p>Potential adopters develop favorable or unfavorable attitudes toward the innovation</p>
                 </div>
-                <div class="flow-step">
-                    <div class="flow-node">
-                        <svg class="svg-icon-xl" viewBox="0 0 24 24" stroke="var(--accent-teal)" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-                    </div>
-                    <h4>Households Invest</h4>
-                    <p>Health, education, and small-scale enterprise spending grows</p>
+                <div class="process-step">
+                    <div class="process-number">3</div>
+                    <h3>Decision</h3>
+                    <p>Actors choose to adopt or reject the innovation based on evaluation</p>
                 </div>
-                <div class="flow-step">
-                    <div class="flow-node">
-                        <svg class="svg-icon-xl" viewBox="0 0 24 24" stroke="var(--accent-emerald)" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
-                    </div>
-                    <h4>Markets Diffuse</h4>
-                    <p>Spillovers reach secondary cities and rural economies</p>
+                <div class="process-step">
+                    <div class="process-number">4</div>
+                    <h3>Implementation</h3>
+                    <p>Adopters put the innovation to use; practical challenges emerge</p>
                 </div>
-                <div class="flow-step">
-                    <div class="flow-node">
-                        <svg class="svg-icon-xl" viewBox="0 0 24 24" stroke="var(--accent-purple)" fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
-                    </div>
-                    <h4>Poverty Compresses</h4>
-                    <p>Universal access to enabling services reduces exclusion</p>
+                <div class="process-step">
+                    <div class="process-number">5</div>
+                    <h3>Confirmation</h3>
+                    <p>Adopters seek reinforcement for their decision; may reverse if negative</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <div class="divider"></div>
-
-    <!-- Implementation & Risks -->
-    <section id="risks">
+    <!-- Factors Section -->
+    <section class="factors" id="factors">
         <div class="container">
-            <div class="reveal">
-                <span class="section-label">Risks & Implementation</span>
-                <h2 class="section-title">Failure Modes &<br>Political Economy</h2>
-                <p class="section-subtitle">
-                    Coordination must be treated as a delivery problem with clear sequencing and accountability,
-                    not rhetorical aspiration.
-                </p>
-            </div>
-            <div class="risks-grid">
-                <div class="risk-card reveal">
-                    <div class="risk-card-header">
-                        <div class="risk-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div>
-                        <h3>Siloed Reforms</h3>
-                    </div>
-                    <p>Reforms that remain isolated across ministries fail to generate the complementary gains that drive nonlinear progress. Coordination is essential.</p>
+            <span class="section-label">Determinants</span>
+            <h2 class="section-title">Factors Affecting Diffusion Speed</h2>
+            <p class="section-subtitle">Understanding what accelerates or hinders the spread of innovations in developing economies.</p>
+            
+            <div class="factors-grid">
+                <div class="factor-category">
+                    <h3><span>🔬</span> Innovation Characteristics</h3>
+                    <ul class="factor-list">
+                        <li><span><strong>Relative Advantage:</strong> How much better is the innovation than current solutions?</span></li>
+                        <li><span><strong>Compatibility:</strong> Does it fit with existing values, experiences, and needs?</span></li>
+                        <li><span><strong>Complexity:</strong> Is it difficult to understand or use?</span></li>
+                        <li><span><strong>Triability:</strong> Can it be experimented with on a limited basis?</span></li>
+                        <li><span><strong>Observability:</strong> Are the results visible to others?</span></li>
+                    </ul>
                 </div>
-                <div class="risk-card reveal">
-                    <div class="risk-card-header">
-                        <div class="risk-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div>
-                        <h3>Enclave Growth</h3>
-                    </div>
-                    <p>A small set of export firms thriving while the broader economy remains informal and disconnected from productivity gains.</p>
+                <div class="factor-category">
+                    <h3><span>🏛️</span> Institutional & Structural Factors</h3>
+                    <ul class="factor-list">
+                        <li><span><strong>Infrastructure Quality:</strong> Physical and digital infrastructure enabling adoption</span></li>
+                        <li><span><strong>Education & Skills:</strong> Human capital to understand and implement innovations</span></li>
+                        <li><span><strong>Institutional Quality:</strong> Rule of law, property rights, contract enforcement</span></li>
+                        <li><span><strong>Financial Access:</strong> Availability of capital for adoption investments</span></li>
+                        <li><span><strong>Trade Openness:</strong> Exposure to international ideas and competition</span></li>
+                    </ul>
                 </div>
-                <div class="risk-card reveal">
-                    <div class="risk-card-header">
-                        <div class="risk-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div>
-                        <h3>Credit Misallocation</h3>
-                    </div>
-                    <p>Credit expansion fueling household debt or speculative activity rather than productive investment, with regulation lagging digital lending innovation.</p>
+                <div class="factor-category">
+                    <h3><span>👥</span> Social & Cultural Factors</h3>
+                    <ul class="factor-list">
+                        <li><span><strong>Trust Networks:</strong> Social capital enabling information flow</span></li>
+                        <li><span><strong>Normative Values:</strong> Cultural attitudes toward change and risk</span></li>
+                        <li><span><strong>Communication Channels:</strong> Media, extension services, peer networks</span></li>
+                        <li><span><strong>Leadership:</strong> Presence of respected early adopters</span></li>
+                        <li><span><strong>Gender Dynamics:</strong> Women's access to information and resources</span></li>
+                    </ul>
                 </div>
-                <div class="risk-card reveal">
-                    <div class="risk-card-header">
-                        <div class="risk-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div>
-                        <h3>Political Economy Resistance</h3>
-                    </div>
-                    <p>Reforms that reduce rents&mdash;customs, land formalization, transparent registries&mdash;create incumbent resistance requiring coalition-building around jobs and services.</p>
-                </div>
-                <div class="risk-card reveal">
-                    <div class="risk-card-header">
-                        <div class="risk-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div>
-                        <h3>Premature Deindustrialization</h3>
-                    </div>
-                    <p>Economies shifting labor directly from agriculture into low-productivity informal services, bypassing the manufacturing capability ladder entirely.</p>
-                </div>
-                <div class="risk-card reveal">
-                    <div class="risk-card-header">
-                        <div class="risk-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div>
-                        <h3>Urbanization Without Planning</h3>
-                    </div>
-                    <p>Unplanned expansion and insecure tenure converting urbanization into congestion rather than productivity, with infrastructure lagging population growth.</p>
+                <div class="factor-category">
+                    <h3><span>💰</span> Economic Factors</h3>
+                    <ul class="factor-list">
+                        <li><span><strong>Income Levels:</strong> Ability to afford adoption costs</span></li>
+                        <li><span><strong>Market Size:</strong> Larger markets attract diffusion investments</span></li>
+                        <li><span><strong>Competition:</strong> Market forces accelerate adoption</span></li>
+                        <li><span><strong>Risk Attitudes:</strong> Willingness to adopt uncertain innovations</span></li>
+                        <li><span><strong>Returns to Adoption:</strong> Expected benefits relative to costs</span></li>
+                    </ul>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Measurement Scorecard -->
-    <section class="scorecard" id="scorecard">
+    <!-- Policy Section -->
+    <section class="policy" id="policy">
         <div class="container">
-            <div class="reveal">
-                <span class="section-label">Measurement Framework</span>
-                <h2 class="section-title">Indicators That<br>Matter by 2035</h2>
-                <p class="section-subtitle">
-                    Tracking structural change, not just aggregate growth. Dispersion should shrink and
-                    median productivity should rise, disaggregated by region and city.
-                </p>
-            </div>
-            <div class="scorecard-grid">
-                <div class="scorecard-item reveal">
-                    <div class="scorecard-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent-gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></div>
-                    <h4>Formal Employment Share</h4>
-                    <p>Percentage of labor force in formal wage jobs, by region</p>
+            <span class="section-label">Policy Implications</span>
+            <h2 class="section-title">Policy Tools for Accelerating Diffusion</h2>
+            <p class="section-subtitle">How governments and institutions can facilitate the spread of beneficial innovations.</p>
+            
+            <div class="policy-grid">
+                <div class="policy-card">
+                    <div class="policy-icon">
+                        <svg viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+                    </div>
+                    <h3>Extension Services</h3>
+                    <p>Government or NGO-run programs that provide technical assistance, training, and information to potential adopters, particularly in agriculture and small business.</p>
                 </div>
-                <div class="scorecard-item reveal">
-                    <div class="scorecard-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent-blue)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V7l8-4v18M13 21V7l6 2v12"/></svg></div>
-                    <h4>Manufacturing Value Added</h4>
-                    <p>Tradable sector contribution to GDP and export complexity</p>
+                <div class="policy-card">
+                    <div class="policy-icon">
+                        <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                    </div>
+                    <h3>Digital Infrastructure</h3>
+                    <p>Investment in telecommunications, internet connectivity, and digital platforms that reduce communication costs and enable faster information diffusion.</p>
                 </div>
-                <div class="scorecard-item reveal">
-                    <div class="scorecard-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent-teal)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="6" width="22" height="14" rx="2"/><path d="M1 10h22"/><path d="M7 15h4M7 18h2"/></svg></div>
-                    <h4>Export Diversification</h4>
-                    <p>Breadth and complexity of export baskets beyond commodities</p>
+                <div class="policy-card">
+                    <div class="policy-icon">
+                        <svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                    </div>
+                    <h3>Subsidies & Incentives</h3>
+                    <p>Tax credits, grants, and subsidies that reduce the cost of adoption, particularly for technologies with positive externalities.</p>
                 </div>
-                <div class="scorecard-item reveal">
-                    <div class="scorecard-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent-emerald)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 20V10M12 20V4M6 20v-6"/></svg></div>
-                    <h4>Firm Size & Survival</h4>
-                    <p>Median firm size and multi-year survival rates of SMEs</p>
+                <div class="policy-card">
+                    <div class="policy-icon">
+                        <svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+                    </div>
+                    <h3> Demonstration Projects</h3>
+                    <p>Pilot programs that showcase innovations, creating visible proof of benefits and reducing uncertainty for potential adopters.</p>
                 </div>
-                <div class="scorecard-item reveal">
-                    <div class="scorecard-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent-orange)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
-                    <h4>Electricity Reliability</h4>
-                    <p>Outage frequency, loss rates, and voltage stability metrics</p>
+                <div class="policy-card">
+                    <div class="policy-icon">
+                        <svg viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+                    </div>
+                    <h3>Trade & Investment Policy</h3>
+                    <p>Opening markets to foreign direct investment and imported technologies creates channels for technology transfer and knowledge spillovers.</p>
                 </div>
-                <div class="scorecard-item reveal">
-                    <div class="scorecard-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent-purple)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20M5 20V10l3-6h8l3 6v10"/><path d="M9 20v-4h6v4"/><circle cx="12" cy="10" r="2"/></svg></div>
-                    <h4>Port & Customs Efficiency</h4>
-                    <p>Dwell times and clearance durations at major trade nodes</p>
-                </div>
-                <div class="scorecard-item reveal">
-                    <div class="scorecard-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent-gold)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 3v18"/></svg></div>
-                    <h4>Land Titling Progress</h4>
-                    <p>Registry completeness and titling throughput rates</p>
-                </div>
-                <div class="scorecard-item reveal">
-                    <div class="scorecard-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--accent-blue)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div>
-                    <h4>SME Credit Penetration</h4>
-                    <p>Productive credit access tied to investment outcomes</p>
+                <div class="policy-card">
+                    <div class="policy-icon">
+                        <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </div>
+                    <h3>Network Formation</h3>
+                    <p>Supporting farmer cooperatives, business associations, and peer learning networks that facilitate horizontal diffusion of innovations.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <div class="divider"></div>
-
-    <!-- Conclusion -->
-    <section class="conclusion" id="conclusion">
-        <div class="conclusion-glow"></div>
-        <div class="container-narrow reveal">
-            <span class="section-label">Conclusion</span>
-            <h2 class="section-title">What Phase A<br>Delivers by 2035</h2>
-            <p>
-                Phase A is the decisive decade for converting foundational reforms into scalable growth.
-                Emerging economies either build integrated systems that allow firms to grow, export, and
-                hire formally&mdash;or remain trapped in fragmentation, informality, and enclave performance.
-            </p>
-            <p>
-                When executed well, this decade delivers integrated markets, reliable production inputs,
-                scalable firms, rising formal employment, and measurable poverty reduction through
-                productivity-driven income gains. Those outcomes form the economic base required for the
-                next phase: compounding inclusion and a universal reasonable standard of living as a
-                realistic mid-century trajectory.
-            </p>
-            <div class="phase-next">
-                Phase B: 2035&ndash;2050 &middot; Compounding Inclusion
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    <!-- Conclusion Section -->
+    <section class="conclusion">
+        <div class="container">
+            <div class="conclusion-content">
+                <h2>The Path Forward</h2>
+                <p>Economic diffusion remains one of the most powerful mechanisms for accelerating development in low-income economies. Understanding how innovations spread—and what accelerates or impedes that spread—is essential for policymakers seeking to promote inclusive growth.</p>
+                <a href="https://github.com/Hunterhghs/Economic-Diffusion-webpage" class="conclusion-cta" target="_blank">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                    View on GitHub
+                </a>
             </div>
         </div>
     </section>
 
     <!-- Footer -->
     <footer>
-        <div class="container">
-            <p>Phase A (2025&ndash;2035): Scaling, Integration & Structural Reallocation &middot; Global Economic Development Framework</p>
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <div class="footer-brand-icon">
+                    <svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                </div>
+                Economic Diffusion
+            </div>
+            <div class="footer-text">An educational resource on development economics</div>
         </div>
     </footer>
 
     <script>
-        // ── Nav scroll effect ──
+        // Navigation scroll effect
         const nav = document.getElementById('nav');
         window.addEventListener('scroll', () => {
-            nav.classList.toggle('scrolled', window.scrollY > 50);
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
         });
 
-        // ── Mobile nav toggle ──
-        const navToggle = document.getElementById('navToggle');
-        const navLinks = document.getElementById('navLinks');
-        navToggle.addEventListener('click', () => {
-            navLinks.classList.toggle('open');
-        });
-        navLinks.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', () => navLinks.classList.remove('open'));
-        });
-
-        // ── Scroll reveal ──
-        const revealObserver = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                }
-            });
-        }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-
-        document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
-
-        // ── Animated bars ──
-        const barObserver = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.style.width = entry.target.dataset.width;
-                }
-            });
-        }, { threshold: 0.3 });
-
-        document.querySelectorAll('.bar-fill').forEach(bar => barObserver.observe(bar));
-
-        // ── Smooth scroll for nav links ──
+        // Smooth scroll for anchor links
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
+            anchor.addEventListener('click', function(e) {
                 e.preventDefault();
                 const target = document.querySelector(this.getAttribute('href'));
                 if (target) {
